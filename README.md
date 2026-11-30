@@ -70,6 +70,6 @@ For any inquiries or feedback, feel free to reach out to me at:
 - **Email**: [shardendu02@gmail.com](mailto:shardendu02@gmail.com)
 - **Instagram**: [@shardendumishra22](https://www.instagram.com/shardendumishra22)
 - **Twitter**: [@Shardendu_M](https://x.com/Shardendu_M)
-- **LinkedIn**: [Shardendu Mishra](https://www.linkedin.com/in/shardendumishra22)
+- **LinkedIn**: [Shardendu Mishra](https://www.linkedin.com/in/mishrashardendu22)
 
 Happy exploring the API Hub!
